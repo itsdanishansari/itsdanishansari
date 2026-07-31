@@ -20,12 +20,12 @@ Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics •
 * ☁️ Multi-cloud literate with hands-on experience in **AWS & Azure** cloud environments.
   
 ---
-## 📜 Certifications
-* **Microsoft Certified:** Power BI Data Analyst Associate (**PL-300**)
-* **Microsoft Certified:** Azure Fundamentals (**AZ-900**)
-* **AWS Certified:** Cloud Practitioner (**CLF-C02**)
-* **The iScale:** Data Analytics Professional Program
-* **Google:** Advanced Data Analytics Professional Certificate
+## 📜 Professional Certifications
+
+* 🏆 **Google Certified:** Advanced Data Analytics Professional Certificate — [*Verify Credentials*](https://learn.microsoft.com/api/credentials/share/en-in/DANISHANSARI-7664/BEAE13025E3861B8?sharingId=564592CA32F17595)
+* 📊 **Microsoft Certified:** Power BI Data Analyst Associate (**PL-300**) — [*Verify Credentials*](https://learn.microsoft.com/api/credentials/share/en-in/DANISHANSARI-7664/BEAE13025E3861B8?sharingId=564592CA32F17595)
+* ☁️ **Microsoft Certified:** Azure Fundamentals (**AZ-900**) — [*Verify Credentials*](https://learn.microsoft.com/api/credentials/share/en-in/DANISHANSARI-7664/93399C11C2FD718D?sharingId=564592CA32F17595)
+* ⚡ **The iScale:** Data Analytics Professional Program
 
 ## 🛠️ Technical Skills
 
