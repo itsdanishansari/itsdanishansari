@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Danish Ansari</h1>
 
 <h3 align="center">
-Data & Business Analyst | MCA (AI & ML)
+Data & Business Analyst | MCA Graduate
 </h3>
 
 <p align="center">
@@ -14,7 +14,7 @@ Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics • AWS
 
 📊 Data & Business Analyst passionate about transforming raw data into meaningful business insights.
 
-🎓 MCA (Artificial Intelligence & Machine Learning)
+🎓 MCA (Chandigarh University)
 
 📈 Experienced in building end-to-end analytics solutions using SQL, Python, Power BI and Excel.
 
@@ -69,9 +69,7 @@ Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics • AWS
 
 ✔ Google Advanced Data Analytics Professional Certificate
 
-✔ AWS Certified Cloud Practitioner
-
-✔ Oracle Agentic AI Foundation Associate
+✔ The iScale – Data Analytics Professional Program
 
 ---
 
