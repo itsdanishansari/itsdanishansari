@@ -1,11 +1,9 @@
 <h1 align="center">Hi 👋, I'm Danish Ansari</h1>
 
-<h3 align="center">
-Data & Business Analyst | MCA Graduate
-</h3>
-
-<p align="center">
-Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics •
+<p align="left">
+  <img src="https://img.shields.io/badge/GOOGLE-ADVANCED_DATA_ANALYTICS-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+  <img src="https://img.shields.io/badge/MICROSOFT_PL--300-POWER_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/MICROSOFT_AZ--900-AZURE-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
 ---
