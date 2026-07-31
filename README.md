@@ -5,7 +5,7 @@ Data & Business Analyst | MCA Graduate
 </h3>
 
 <p align="center">
-Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics • AWS Cloud Practitioner
+Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics •
 </p>
 
 ---
@@ -14,7 +14,9 @@ Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics • AWS
 
 ## 👨‍💻 About Me
 * 📊 **Data & Business Analyst** with an **MCA from Chandigarh University**, specializing in converting complex enterprise data into strategic decisions and actionable BI dashboards.
+  
 * 🚀 Expertise in **Statistical Analysis, A/B Testing, Predictive Modeling, and Revenue Analytics**.
+  
 * ☁️ Multi-cloud literate with hands-on experience in **AWS & Azure** cloud environments.
   
 ---
@@ -69,40 +71,22 @@ Microsoft Certified (PL-300 & AZ-900) • Google Advanced Data Analytics • AWS
 
 ---
 
-# 📈 GitHub Stats
+## 📫 Connect with Me
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itsdanishansari&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdanishansari&layout=compact&theme=tokyonight"/>
-
+  <a href="mailto:danish.ansari76@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/itsdanishansari/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/itsdanishansari">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
-
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=itsdanishansari&theme=tokyonight"/>
-
+  🌟 <i>Thanks for visiting my profile! Feel free to reach out for collaborations or opportunities.</i>
 </p>
-
----
-
-# 📫 Connect with Me
-
-📧 danish.ansari76@gmail.com
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/itsdanishansari/
-
-🐙 GitHub
-
-https://github.com/itsdanishansari
-
----
-
-### ⭐ Thanks for visiting my profile!
