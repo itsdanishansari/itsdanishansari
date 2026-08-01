@@ -11,7 +11,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:danish.ansari76@gmail.com)
 
 ## 👨‍💻 About Me
-* 📊 **Data & Business Analyst** with an **MCA from Chandigarh University**, specializing in converting complex enterprise data into strategic decisions and actionable BI dashboards.
+* 📊 **Data & Business Analyst** with an **MCA (AI & ML) from Chandigarh University**, specializing in converting complex enterprise data into strategic decisions and actionable BI dashboards.
   
 * 🚀 Expertise in **Statistical Analysis, A/B Testing, Predictive Modeling, and Revenue Analytics**.
   
