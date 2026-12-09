@@ -28,7 +28,8 @@
 * 🏆 **Google Certified:** Advanced Data Analytics Professional Certificate — [*Verify Credentials*](https://coursera.org/share/f125a2f127ea43759969d9477724570e)
 * 📊 **Microsoft Certified:** Power BI Data Analyst Associate (**PL-300**) — [*Verify Credentials*](https://learn.microsoft.com/api/credentials/share/en-in/DANISHANSARI-7664/BEAE13025E3861B8?sharingId=564592CA32F17595)
 * ☁️ **Microsoft Certified:** Azure Fundamentals (**AZ-900**) — [*Verify Credentials*](https://learn.microsoft.com/api/credentials/share/en-in/DANISHANSARI-7664/93399C11C2FD718D?sharingId=564592CA32F17595)
-* ⚡ **The iScale:** Data Analytics Professional Program
+* ☁️ **AWS Certified:** AWS Certified Cloud Practitioner (**CLF-C02**) — [*Verify Credentials*](https://cp.certmetrics.com/amazon/en/public/verify/credential/17ef9dc1f9494b5195864492d2f8289f)
+* 🤖 **Oracle Certified:** Agentic AI Foundation Associate — [*Verify Credentials*](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=C4AF934D62E5B763BF98E2DE1EF6672ABF4C59E397C9CC0242664CFD150B418E)
 
 ## 🛠️ Technical Skills
 
