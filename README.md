@@ -1,11 +1,12 @@
 <h1 align="center">Hi 👋, I'm Danish Ansari</h1>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/GOOGLE-ADVANCED_DATA_ANALYTICS-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
-  <img src="https://img.shields.io/badge/MICROSOFT_PL--300-POWER_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/MICROSOFT_AZ--900-AZURE-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_CLF--C02-CLOUD_PRACTITIONER-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
-</p>
+   <img src="https://img.shields.io/badge/GOOGLE-ADVANCED_DATA_ANALYTICS-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+   <img src="https://img.shields.io/badge/MICROSOFT_PL--300-POWER_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" />
+   <img src="https://img.shields.io/badge/MICROSOFT_AZ--900-AZURE-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+   <img src="https://img.shields.io/badge/AWS-CLOUD_CERTIFIED-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+   <img src="https://img.shields.io/badge/MICROSOFT-FABRIC-117865?style=for-the-badge" />
+   <img src="https://img.shields.io/badge/ORACLE-AGENTIC_AI-F80000?style=for-the-badge" />
 
 ---
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsdanishansari)
