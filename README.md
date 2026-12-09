@@ -13,11 +13,14 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:danish.ansari76@gmail.com)
 
 ## 👨‍💻 About Me
-* 📊 **Data & Business Analyst** with an **MCA (AI & ML) from Chandigarh University**, specializing in converting complex enterprise data into strategic decisions and actionable BI dashboards.
-  
-* 🚀 Expertise in **Statistical Analysis, A/B Testing, Predictive Modeling, and Revenue Analytics**.
-  
-* ☁️ Multi-cloud literate with hands-on experience in **AWS & Azure** cloud environments.
+
+* 📊 **Data Analyst | Business Intelligence Analyst** with an **MCA in (AI & ML) from Chandigarh University**, focused on transforming complex datasets into actionable business insights and data-driven decisions.
+
+* 📈 Skilled in **SQL, Python, Power BI, and Advanced Excel**, with expertise in **Data Analytics, Statistical Analysis, Hypothesis Testing, KPI Reporting, and Business Intelligence**.
+
+* 🎯 Experienced in building interactive BI dashboards, performing **Exploratory Data Analysis (EDA)**, identifying business trends, and translating analytical findings into strategic recommendations.
+
+* ☁️ **Multi-Cloud & BI Certified** with credentials across **Microsoft Power BI (PL-300), Microsoft Fabric, Azure, and AWS Cloud**, complemented by knowledge of **ETL, Data Modeling, and Cloud-based Analytics**.
   
 ---
 ## 📜 Professional Certifications
