@@ -4,6 +4,7 @@
   <img src="https://img.shields.io/badge/GOOGLE-ADVANCED_DATA_ANALYTICS-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
   <img src="https://img.shields.io/badge/MICROSOFT_PL--300-POWER_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/MICROSOFT_AZ--900-AZURE-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_CLF--C02-CLOUD_PRACTITIONER-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
 </p>
 
 ---
